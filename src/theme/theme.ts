@@ -1,0 +1,51 @@
+import { MD3DarkTheme, MD3LightTheme, type MD3Theme } from 'react-native-paper';
+
+export const CineDarkTheme: MD3Theme = {
+  ...MD3DarkTheme,
+  roundness: 14,
+  colors: {
+    ...MD3DarkTheme.colors,
+    primary: '#38BDF8',
+    onPrimary: '#042F49',
+    primaryContainer: '#0C4A6E',
+    onPrimaryContainer: '#E0F2FE',
+    secondary: '#F59E0B',
+    onSecondary: '#451A03',
+    secondaryContainer: '#78350F',
+    onSecondaryContainer: '#FEF3C7',
+    tertiary: '#A78BFA',
+    background: '#0B1120',
+    surface: '#111827',
+    surfaceVariant: '#1E293B',
+    onBackground: '#F8FAFC',
+    onSurface: '#F1F5F9',
+    onSurfaceVariant: '#94A3B8',
+    outline: '#334155',
+    error: '#F87171',
+  },
+};
+
+export const CineLightTheme: MD3Theme = {
+  ...MD3LightTheme,
+  roundness: 14,
+  colors: {
+    ...MD3LightTheme.colors,
+    primary: '#0284C7',
+    onPrimary: '#FFFFFF',
+    primaryContainer: '#E0F2FE',
+    onPrimaryContainer: '#0C4A6E',
+    secondary: '#D97706',
+    onSecondary: '#FFFFFF',
+    secondaryContainer: '#FEF3C7',
+    onSecondaryContainer: '#78350F',
+    tertiary: '#7C3AED',
+    background: '#F8FAFC',
+    surface: '#FFFFFF',
+    surfaceVariant: '#E2E8F0',
+    onBackground: '#0F172A',
+    onSurface: '#0F172A',
+    onSurfaceVariant: '#475569',
+    outline: '#CBD5E1',
+    error: '#DC2626',
+  },
+};
